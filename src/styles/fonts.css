@@ -1,0 +1,34 @@
+/*
+  JetBrains Mono — self-hosted
+  Place the following files in public/fonts/:
+    - JetBrainsMono-Regular.woff2
+    - JetBrainsMono-Bold.woff2
+    - JetBrainsMono-Italic.woff2
+
+  Download from: https://www.jetbrains.com/lp/mono/
+  Or run: bash scripts/download-fonts.sh
+*/
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("/fonts/JetBrainsMono-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,9 @@
+{
+  "title": "NODO_02",
+  "body": "Ogni giorno lasci dietro di te una scia invisibile: minuti dati per scontati, pause interrotte, attese dimenticate.\n\nAlla fine resta una domanda semplice: dove è finito il tempo che pensavi di avere?\n\nNel registro allegato i frammenti sono separati. Ricostruisci quale contenitore ha raccolto più tempo disperso. Il suo nome apre il nodo successivo.",
+  "hint": "Somma i minuti per ogni contenitore. La chiave è il nome del totale più alto.",
+  "attachment": {
+    "type": "pdf",
+    "label": "RICOSTRUISCI IL REGISTRO"
+  }
+}

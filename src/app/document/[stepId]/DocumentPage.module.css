@@ -1,0 +1,149 @@
+.page {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  margin-top: calc(var(--space-xl) * -1);
+  min-height: calc(100dvh - 96px);
+  background: #f7f7f4;
+  color: #10131a;
+}
+
+.toolbar {
+  position: sticky;
+  top: 45px;
+  z-index: 90;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: max(14px, env(safe-area-inset-top)) 16px 14px;
+  border-bottom: 1px solid #d6d6d0;
+  background: #0e0e1a;
+  color: var(--color-muted);
+}
+
+.title {
+  min-width: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.closeLink {
+  flex-shrink: 0;
+  border: 1px solid var(--color-grid);
+  color: var(--color-muted);
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 8px 12px;
+}
+
+.document {
+  padding: 24px 16px 56px;
+  font-family: var(--font-mono);
+}
+
+.heading {
+  margin: 0 0 8px;
+  font-size: 16px;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+
+.meta {
+  margin-bottom: 22px;
+  font-size: 11px;
+  line-height: 1.55;
+  color: #4a4d55;
+}
+
+.table {
+  display: none;
+}
+
+.cards {
+  display: grid;
+  gap: 8px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 4px 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e0e0da;
+  break-inside: avoid;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.field {
+  display: contents;
+}
+
+.label {
+  color: #62666f;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.value {
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.activity {
+  font-weight: 700;
+}
+
+@media (min-width: 760px) {
+  .page {
+    margin-top: -60px;
+  }
+
+  .document {
+    padding: 32px;
+  }
+
+  .heading {
+    font-size: 18px;
+  }
+
+  .cards {
+    display: none;
+  }
+
+  .table {
+    width: 100%;
+    border-collapse: collapse;
+    display: table;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .table th {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid #b8bab8;
+    color: #333740;
+  }
+
+  .table td {
+    padding: 6px 10px;
+    border-bottom: 1px solid #e5e5df;
+    vertical-align: top;
+  }
+
+  .table tr:nth-child(even) td {
+    background: #efefeb;
+  }
+}

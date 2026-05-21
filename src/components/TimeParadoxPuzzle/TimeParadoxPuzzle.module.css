@@ -1,0 +1,315 @@
+.panel {
+  margin-bottom: var(--space-lg);
+  border: 1px solid color-mix(in oklch, var(--color-grid) 72%, var(--color-sand));
+  background:
+    radial-gradient(
+      circle at 82% 18%,
+      color-mix(in oklch, var(--color-sand) 13%, transparent),
+      transparent 34%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in oklch, var(--color-surface) 68%, transparent),
+      color-mix(in oklch, var(--color-bg) 90%, transparent)
+    );
+  padding: var(--space-md);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.title,
+.meter,
+.loopTitle,
+.pending,
+.keywordLine {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.title {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.subtitle {
+  max-width: 54ch;
+  margin: 8px 0 0;
+  color: color-mix(in oklch, var(--color-text) 78%, var(--color-muted));
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.meter {
+  flex-shrink: 0;
+  color: color-mix(in oklch, var(--color-sand) 78%, var(--color-muted));
+  font-size: 12px;
+}
+
+.body {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.fragments {
+  display: grid;
+  gap: 8px;
+}
+
+.fragment {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 168px;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 10px 0;
+  border-top: 1px solid color-mix(in oklch, var(--color-grid) 70%, transparent);
+  transition: opacity 180ms ease, border-color 180ms ease;
+}
+
+.fragment:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.fragmentSelected {
+  border-color: color-mix(in oklch, var(--color-sand) 56%, var(--color-grid));
+}
+
+.fragmentNoise {
+  opacity: 0.62;
+}
+
+.fragmentText {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.choiceGroup {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.choiceBtn,
+.choiceActive {
+  min-height: 40px;
+  border: 1px solid color-mix(in oklch, var(--color-grid) 78%, var(--color-muted));
+  background: transparent;
+  color: var(--color-muted);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 150ms ease, border-color 150ms ease, background 150ms ease, transform 150ms ease;
+}
+
+.choiceBtn:hover {
+  color: var(--color-sand);
+  border-color: color-mix(in oklch, var(--color-sand) 74%, var(--color-grid));
+}
+
+.choiceActive {
+  border-color: var(--color-sand);
+  background: var(--color-sand-glow);
+  color: var(--color-sand);
+}
+
+.loopArea {
+  min-width: 0;
+  border: 1px solid color-mix(in oklch, var(--color-grid) 76%, transparent);
+  background: color-mix(in oklch, var(--color-bg) 62%, transparent);
+  padding: var(--space-md);
+}
+
+.loopTitle {
+  margin-bottom: var(--space-sm);
+  color: var(--color-muted);
+  font-size: 10px;
+}
+
+.loop,
+.loopClosed {
+  display: grid;
+  gap: 8px;
+  color: var(--color-text);
+}
+
+.loopClosed {
+  border: 1px solid color-mix(in oklch, var(--color-sand) 36%, transparent);
+  padding: 12px;
+  animation: loopPulse 1300ms ease-out 1;
+}
+
+.emptyLoop,
+.loopNode,
+.returnArrow {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.emptyLoop {
+  color: var(--color-muted);
+}
+
+.loopNode {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  min-height: 32px;
+  border-bottom: 1px solid color-mix(in oklch, var(--color-grid) 68%, transparent);
+  padding-bottom: 8px;
+  color: var(--color-sand);
+  animation: nodeIn 220ms ease-out both;
+}
+
+.loopNode:last-of-type {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.arrow,
+.returnArrow {
+  color: color-mix(in oklch, var(--color-sand) 72%, var(--color-muted));
+}
+
+.arrow {
+  margin-left: 2px;
+}
+
+.returnArrow {
+  display: block;
+  margin-top: 4px;
+  border-top: 1px solid color-mix(in oklch, var(--color-grid) 68%, transparent);
+  padding-top: 10px;
+  color: var(--color-sand);
+}
+
+.pending,
+.reveal {
+  margin-top: var(--space-md);
+  border-top: 1px solid color-mix(in oklch, var(--color-grid) 70%, transparent);
+  padding-top: var(--space-md);
+}
+
+.pending {
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.reveal {
+  display: grid;
+  gap: 8px;
+  animation: revealIn 360ms ease-out both;
+}
+
+.revealCopy {
+  color: color-mix(in oklch, var(--color-text) 86%, var(--color-muted));
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.keywordLine {
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+.keywordLine strong {
+  display: inline-block;
+  margin-left: 10px;
+  color: var(--color-sand);
+  font-size: 18px;
+  letter-spacing: 0.08em;
+  text-shadow: 0 0 16px color-mix(in oklch, var(--color-sand) 42%, transparent);
+}
+
+@keyframes nodeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes loopPulse {
+  0% {
+    box-shadow: 0 0 0 color-mix(in oklch, var(--color-sand) 0%, transparent);
+  }
+  55% {
+    box-shadow: 0 0 28px color-mix(in oklch, var(--color-sand) 22%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 color-mix(in oklch, var(--color-sand) 0%, transparent);
+  }
+}
+
+@keyframes revealIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loopClosed,
+  .loopNode,
+  .reveal {
+    animation: none;
+  }
+}
+
+@media (min-width: 860px) {
+  .panel {
+    padding: var(--space-lg);
+  }
+
+  .body {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.76fr);
+    align-items: start;
+  }
+
+  .loopArea {
+    position: sticky;
+    top: 92px;
+  }
+
+  .loopClosed {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .fragment {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .choiceGroup {
+    width: 100%;
+  }
+}

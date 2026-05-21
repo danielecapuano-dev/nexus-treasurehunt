@@ -1,0 +1,176 @@
+/* ─── CSS Variables ─── */
+:root {
+  /* Palette Sabbia Viva */
+  --color-void: #07070f;
+  --color-surface: #0e0e1a;
+  --color-sand: #4F8EF7;
+  --color-sand-glow: #4F8EF730;
+  --color-text: #e2e8f0;
+  --color-muted: #94a3b8;
+  --color-grid: #1a1a2e;
+  --color-denied: #ff3333;
+  --color-denied-glow: #ff333320;
+
+  /* Typography */
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+
+  /* Spacing */
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 20px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-xxl: 48px;
+
+  /* Radius */
+  --radius-none: 0;
+  --radius-soft: 4px;
+
+  /* Glow vocabulary */
+  --glow-focus: 0 0 12px var(--color-sand-glow);
+  --glow-denied: 0 0 8px var(--color-denied-glow);
+  --glow-logo: 0 0 24px #4F8EF740;
+  --glow-code: 0 0 16px #4F8EF750;
+}
+
+/* ─── Reset ─── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  background-color: var(--color-void);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ─── Semantic font rule: buttons and inputs default to mono ─── */
+input,
+button {
+  font-family: var(--font-mono);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--color-sand);
+  outline-offset: 3px;
+}
+
+/* ─── Layout ─── */
+.header {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--color-grid);
+  position: sticky;
+  top: 0;
+  background: var(--color-void);
+  z-index: 100;
+}
+
+.headerContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) var(--space-md);
+}
+
+.headerMark {
+  width: 5px;
+  height: 5px;
+  background: var(--color-sand);
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+.main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-md);
+  min-height: calc(100dvh - 96px);
+  position: relative;
+  z-index: 1;
+}
+
+.footer {
+  text-align: center;
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--color-muted);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-top: 1px solid var(--color-grid);
+  position: relative;
+  z-index: 1;
+}
+
+/* ─── Animations ─── */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  15%       { transform: translateX(-8px); }
+  30%       { transform: translateX(8px); }
+  45%       { transform: translateX(-5px); }
+  60%       { transform: translateX(5px); }
+  75%       { transform: translateX(-2px); }
+  90%       { transform: translateX(2px); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.7; }
+}
+
+/* ─── Responsive ─── */
+@media (min-width: 640px) {
+  .main {
+    padding: 60px var(--space-md);
+  }
+}
+
+/* ─── Reduced motion ─── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

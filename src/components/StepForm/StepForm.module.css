@@ -1,0 +1,16 @@
+.container {
+  animation: fadeIn 400ms ease-out;
+}
+
+.inputArea {
+  animation: fadeIn 300ms ease-out;
+}
+
+.advanceError {
+  margin-top: var(--space-sm);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--color-sand);
+  line-height: 1.6;
+}

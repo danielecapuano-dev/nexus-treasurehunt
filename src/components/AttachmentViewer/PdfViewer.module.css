@@ -1,0 +1,230 @@
+.container {
+  margin-bottom: 32px;
+  border: 1px dashed var(--color-grid);
+  background: var(--color-surface);
+  padding: var(--space-md);
+}
+
+.header {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.openBtn {
+  background: transparent;
+  border: 1px solid var(--color-sand);
+  color: var(--color-sand);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background 150ms ease;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.openBtn:hover {
+  background: var(--color-sand-glow);
+}
+
+.openBtn:disabled {
+  cursor: wait;
+  opacity: 0.78;
+}
+
+.error {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-denied);
+  margin-top: var(--space-sm);
+  letter-spacing: 0.06em;
+  line-height: 1.6;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 7, 15, 0.88);
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  animation: fadeIn 200ms ease-out;
+}
+
+.modalShell {
+  width: min(1080px, 100%);
+  height: min(820px, 100%);
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-grid);
+  background: var(--color-bg);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: var(--space-sm) var(--space-md);
+  border-bottom: 1px solid var(--color-grid);
+  background: var(--color-surface);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.modalControls {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.modalTitle {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.modeSwitch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-grid);
+}
+
+.modeBtn,
+.modeActive {
+  background: transparent;
+  border: 0;
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.modeActive {
+  color: var(--color-sand);
+  background: var(--color-sand-glow);
+}
+
+.modeBtn:hover {
+  color: var(--color-sand);
+}
+
+.closeBtn {
+  background: transparent;
+  border: 1px solid var(--color-grid);
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  cursor: pointer;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.closeBtn:hover {
+  color: var(--color-sand);
+  border-color: var(--color-sand);
+}
+
+.pdfFrame {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  border: none;
+  background: #2f2f2f;
+}
+
+.textFrame {
+  flex: 1;
+  min-height: 0;
+  overflow: scroll;
+  background: #f7f7f4;
+  color: #0f1117;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-x pan-y;
+}
+
+.textContent {
+  display: inline-block;
+  margin: 0;
+  padding: 28px;
+  width: max-content;
+  min-width: max-content;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.55;
+  letter-spacing: 0;
+  white-space: pre;
+  color: inherit;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+@media (max-width: 640px) {
+  .overlay {
+    padding: 0;
+  }
+
+  .modalShell {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .modalHeader {
+    min-height: 132px;
+    padding: 26px 12px 12px;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .modalControls {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .modalTitle {
+    font-size: 10px;
+  }
+
+  .closeBtn {
+    position: absolute;
+    top: 14px;
+    right: 12px;
+    min-height: 40px;
+    padding: 8px 12px;
+  }
+
+  .modeBtn,
+  .modeActive {
+    min-height: 34px;
+    padding: 7px 9px;
+  }
+
+  .textContent {
+    padding: 18px;
+    font-size: 11px;
+    line-height: 1.6;
+  }
+}

@@ -1,0 +1,102 @@
+NEXUS WORK ACTIVITY TRACE / AUDIT SNAPSHOT
+Periodo osservato: 2026-05-12 / 2026-05-14   export testo   record: 95
+
+DATA        ORA     ATTIVITA'                         PROGETTO    DURATA   ORIGINE   STATO
+--------------------------------------------------------------------------------------------------
+2026-05-12  08:00   Standup team prodotto             NEX-BOARD   00:09    manuale   chiuso
+2026-05-12  08:23   Pulizia duplicati CRM             DASH-09     00:26    timer     catalogato
+2026-05-12  08:46   Controllo anomalie accessi        AUD-06      00:43    manuale   chiuso
+2026-05-12  09:09   Controllo milestone aperte        CORE-API    01:00    timer     catalogato
+2026-05-12  09:32   Revisione dashboard operativa     SYNC-24     01:17    manuale   chiuso
+2026-05-12  09:55   Classificazione note sparse       OPS-17      00:20    timer     catalogato
+2026-05-12  10:18   Analisi ticket supporto           CRM-OPS     00:37    manuale   chiuso
+2026-05-12  10:41   Aggiornamento forecast            PLAN-3      00:54    timer     catalogato
+2026-05-12  11:04   Brief con team finance            CS-LOG      01:11    manuale   chiuso
+2026-05-12  11:27   Aggiornamento piano consegne      FLOW-12     00:14    timer     catalogato
+2026-05-12  11:50   Validazione metriche funnel       REV-Q2      00:31    manuale   chiuso
+2026-05-12  12:13   Pulizia eventi non associati      TIME-01     00:48    timer     catalogato
+2026-05-12  12:36   Scrittura specifiche API          NEX-BOARD   01:05    manuale   chiuso
+2026-05-12  12:59   Triaging segnalazioni interne     DASH-09     01:22    timer     catalogato
+2026-05-12  13:22   Revisione policy approvazioni     AUD-06      00:25    manuale   chiuso
+2026-05-12  13:45   Consolidamento report giornaliero CORE-API    00:42    timer     catalogato
+2026-05-12  14:08   Ricerca evidenze audit            SYNC-24     00:59    manuale   chiuso
+2026-05-12  14:31   Controllo stato integrazioni      OPS-17      01:16    timer     catalogato
+2026-05-12  14:54   QA dashboard analytics            CRM-OPS     00:19    manuale   chiuso
+2026-05-12  15:17   Preparazione retrospettiva        PLAN-3      00:36    timer     catalogato
+2026-05-12  15:40   Normalizzazione task importati    CS-LOG      00:53    manuale   chiuso
+2026-05-12  16:03   Smistamento richieste prodotto    FLOW-12     01:10    timer     catalogato
+2026-05-12  16:26   Revisione workflow onboarding     REV-Q2      00:13    manuale   chiuso
+2026-05-12  16:49   Revisione backlog sprint          TIME-01     00:30    timer     catalogato
+2026-05-12  17:12   Verifica timesheet team           NEX-BOARD   00:47    manuale   chiuso
+2026-05-12  17:35   Pulizia board progetto            DASH-09     01:04    timer     catalogato
+2026-05-12  08:13   Analisi scostamento ore           AUD-06      01:21    manuale   chiuso
+2026-05-12  08:36   Preparazione materiale demo       CORE-API    00:24    timer     catalogato
+2026-05-12  08:59   Aggiornamento registro rischi     SYNC-24     00:41    manuale   chiuso
+2026-05-12  09:22   Controllo report vendite          OPS-17      00:58    timer     catalogato
+2026-05-12  09:45   Riconciliazione calendario        CRM-OPS     01:15    manuale   chiuso
+2026-05-12  10:08   Validazione export CSV            PLAN-3      00:18    timer     catalogato
+2026-05-13  10:31   Verifica meeting registrati       CS-LOG      00:35    manuale   chiuso
+2026-05-13  10:54   Sync con reparto sales            FLOW-12     00:52    timer     catalogato
+2026-05-13  11:17   Verifica permessi workspace       REV-Q2      01:09    manuale   chiuso
+2026-05-13  11:40   Allineamento customer success     TIME-01     00:12    timer     catalogato
+2026-05-13  12:03   Revisione nota operativa          NEX-BOARD   00:29    manuale   chiuso
+2026-05-13  12:26   Stesura riepilogo cliente         DASH-09     00:46    timer     catalogato
+2026-05-13  12:49   Controllo duplicati agenda        AUD-06      01:03    manuale   chiuso
+2026-05-13  13:12   Rilettura verbale cliente         CORE-API    01:20    timer     catalogato
+2026-05-13  13:35   Standup team prodotto             SYNC-24     00:23    manuale   chiuso
+2026-05-13  13:58   Pulizia duplicati CRM             OPS-17      00:40    timer     catalogato
+2026-05-13  14:21   Controllo anomalie accessi        CRM-OPS     00:57    manuale   chiuso
+2026-05-13  14:44   Controllo milestone aperte        PLAN-3      01:14    timer     catalogato
+2026-05-13  15:07   Revisione dashboard operativa     CS-LOG      00:17    manuale   chiuso
+2026-05-13  15:30   Classificazione note sparse       FLOW-12     00:34    timer     catalogato
+2026-05-13  15:53   Analisi ticket supporto           REV-Q2      00:51    manuale   chiuso
+2026-05-13  16:16   Aggiornamento forecast            TIME-01     01:08    timer     catalogato
+2026-05-13  16:39   Brief con team finance            NEX-BOARD   00:11    manuale   chiuso
+2026-05-13  17:02   Aggiornamento piano consegne      DASH-09     00:28    timer     catalogato
+2026-05-13  17:25   Validazione metriche funnel       AUD-06      00:45    manuale   chiuso
+2026-05-13  08:03   Pulizia eventi non associati      CORE-API    01:02    timer     catalogato
+2026-05-13  08:26   Scrittura specifiche API          SYNC-24     01:19    manuale   chiuso
+2026-05-13  08:49   Triaging segnalazioni interne     OPS-17      00:22    timer     catalogato
+2026-05-13  09:12   Revisione policy approvazioni     CRM-OPS     00:39    manuale   chiuso
+2026-05-13  09:35   Consolidamento report giornaliero PLAN-3      00:56    timer     catalogato
+2026-05-13  09:58   Ricerca evidenze audit            CS-LOG      01:13    manuale   chiuso
+2026-05-13  10:21   Controllo stato integrazioni      FLOW-12     00:16    timer     catalogato
+2026-05-13  10:44   QA dashboard analytics            REV-Q2      00:33    manuale   chiuso
+2026-05-13  11:07   Preparazione retrospettiva        TIME-01     00:50    timer     catalogato
+2026-05-13  11:30   Normalizzazione task importati    NEX-BOARD   01:07    manuale   chiuso
+2026-05-13  11:53   Smistamento richieste prodotto    DASH-09     00:10    timer     catalogato
+2026-05-13  12:16   Revisione workflow onboarding     AUD-06      00:27    manuale   chiuso
+2026-05-14  12:39   Revisione backlog sprint          CORE-API    00:44    timer     catalogato
+2026-05-14  13:02   Verifica timesheet team           SYNC-24     01:01    manuale   chiuso
+2026-05-14  13:25   Pulizia board progetto            OPS-17      01:18    timer     catalogato
+2026-05-14  13:48   Analisi scostamento ore           CRM-OPS     00:21    manuale   chiuso
+2026-05-14  17:04   NXS-1704-A9                       TIME-01     00:01    import    catalogato
+2026-05-14  14:11   Preparazione materiale demo       PLAN-3      00:38    timer     catalogato
+2026-05-14  14:34   Aggiornamento registro rischi     CS-LOG      00:55    manuale   chiuso
+2026-05-14  14:57   Controllo report vendite          FLOW-12     01:12    timer     catalogato
+2026-05-14  15:20   Riconciliazione calendario        REV-Q2      00:15    manuale   chiuso
+2026-05-14  15:43   Validazione export CSV            TIME-01     00:32    timer     catalogato
+2026-05-14  16:06   Verifica meeting registrati       NEX-BOARD   00:49    manuale   chiuso
+2026-05-14  16:29   Sync con reparto sales            DASH-09     01:06    timer     catalogato
+2026-05-14  16:52   Verifica permessi workspace       AUD-06      00:09    manuale   chiuso
+2026-05-14  17:15   Allineamento customer success     CORE-API    00:26    timer     catalogato
+2026-05-14  17:38   Revisione nota operativa          SYNC-24     00:43    manuale   chiuso
+2026-05-14  08:16   Stesura riepilogo cliente         OPS-17      01:00    timer     catalogato
+2026-05-14  08:39   Controllo duplicati agenda        CRM-OPS     01:17    manuale   chiuso
+2026-05-14  09:02   Rilettura verbale cliente         PLAN-3      00:20    timer     catalogato
+2026-05-14  09:25   Standup team prodotto             CS-LOG      00:37    manuale   chiuso
+2026-05-14  09:48   Pulizia duplicati CRM             FLOW-12     00:54    timer     catalogato
+2026-05-14  10:11   Controllo anomalie accessi        REV-Q2      01:11    manuale   chiuso
+2026-05-14  10:34   Controllo milestone aperte        TIME-01     00:14    timer     catalogato
+2026-05-14  10:57   Revisione dashboard operativa     NEX-BOARD   00:31    manuale   chiuso
+2026-05-14  11:20   Classificazione note sparse       DASH-09     00:48    timer     catalogato
+2026-05-14  11:43   Analisi ticket supporto           AUD-06      01:05    manuale   chiuso
+2026-05-14  12:06   Aggiornamento forecast            CORE-API    01:22    timer     catalogato
+2026-05-14  12:29   Brief con team finance            SYNC-24     00:25    manuale   chiuso
+2026-05-14  12:52   Aggiornamento piano consegne      OPS-17      00:42    timer     catalogato
+2026-05-14  13:15   Validazione metriche funnel       CRM-OPS     00:59    manuale   chiuso
+2026-05-14  13:38   Pulizia eventi non associati      PLAN-3      01:16    timer     catalogato
+2026-05-14  14:01   Scrittura specifiche API          CS-LOG      00:19    manuale   chiuso
+2026-05-14  14:24   Triaging segnalazioni interne     FLOW-12     00:36    timer     catalogato
+
+NEXUS TRACE ARCHIVE - export normalizzato - record ordinati per acquisizione

@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-20T00:00:00Z",
+  "title": "Design System: Nexus Treasure Hunt",
+  "extensions": {
+    "colorMeta": {
+      "void-substrate": {
+        "role": "neutral",
+        "displayName": "Void Substrate",
+        "canonical": "oklch(4% 0 0)",
+        "tonalRamp": [
+          "oklch(4% 0 0)",
+          "oklch(8% 0 0)",
+          "oklch(14% 0 0)",
+          "oklch(22% 0 0)",
+          "oklch(32% 0 0)",
+          "oklch(46% 0 0)",
+          "oklch(62% 0 0)",
+          "oklch(80% 0 0)"
+        ]
+      },
+      "terminal-surface": {
+        "role": "neutral",
+        "displayName": "Terminal Surface",
+        "canonical": "oklch(6% 0 0)",
+        "tonalRamp": [
+          "oklch(6% 0 0)",
+          "oklch(10% 0 0)",
+          "oklch(16% 0 0)",
+          "oklch(24% 0 0)",
+          "oklch(34% 0 0)",
+          "oklch(48% 0 0)",
+          "oklch(64% 0 0)",
+          "oklch(82% 0 0)"
+        ]
+      },
+      "phosphor-pulse": {
+        "role": "primary",
+        "displayName": "Phosphor Pulse",
+        "canonical": "oklch(90% 0.26 155)",
+        "tonalRamp": [
+          "oklch(12% 0.08 155)",
+          "oklch(22% 0.14 155)",
+          "oklch(35% 0.20 155)",
+          "oklch(48% 0.24 155)",
+          "oklch(60% 0.26 155)",
+          "oklch(72% 0.26 155)",
+          "oklch(84% 0.26 155)",
+          "oklch(94% 0.10 155)"
+        ]
+      },
+      "decoded-signal": {
+        "role": "neutral",
+        "displayName": "Decoded Signal",
+        "canonical": "oklch(80% 0 0)",
+        "tonalRamp": [
+          "oklch(10% 0 0)",
+          "oklch(20% 0 0)",
+          "oklch(32% 0 0)",
+          "oklch(46% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(82% 0 0)",
+          "oklch(93% 0 0)"
+        ]
+      },
+      "static-noise": {
+        "role": "neutral",
+        "displayName": "Static Noise",
+        "canonical": "oklch(32% 0 0)",
+        "tonalRamp": [
+          "oklch(8% 0 0)",
+          "oklch(14% 0 0)",
+          "oklch(22% 0 0)",
+          "oklch(32% 0 0)",
+          "oklch(46% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(88% 0 0)"
+        ]
+      },
+      "breach-signal": {
+        "role": "tertiary",
+        "displayName": "Breach Signal",
+        "canonical": "oklch(58% 0.27 28)",
+        "tonalRamp": [
+          "oklch(12% 0.08 28)",
+          "oklch(22% 0.14 28)",
+          "oklch(34% 0.20 28)",
+          "oklch(46% 0.25 28)",
+          "oklch(58% 0.27 28)",
+          "oklch(68% 0.22 28)",
+          "oklch(78% 0.14 28)",
+          "oklch(90% 0.06 28)"
+        ]
+      },
+      "grid-line": {
+        "role": "neutral",
+        "displayName": "Grid Line",
+        "canonical": "oklch(12% 0 0)",
+        "tonalRamp": [
+          "oklch(5% 0 0)",
+          "oklch(9% 0 0)",
+          "oklch(14% 0 0)",
+          "oklch(22% 0 0)",
+          "oklch(34% 0 0)",
+          "oklch(50% 0 0)",
+          "oklch(68% 0 0)",
+          "oklch(86% 0 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Logo, brand reveal heading, discount code. Maximum weight and size — used sparingly."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Enigma text and narrative copy. Rendered character-by-character via typewriter effect."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "UI chrome: submit button, modal headers, error messages, feature list text."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Footer system string, code labels, skip hints. Maximum compression."
+      }
+    },
+    "shadows": [
+      {
+        "name": "phosphor-focus",
+        "value": "0 0 8px #00ff8840",
+        "purpose": "Focused input field. The terminal awaits input."
+      },
+      {
+        "name": "breach-focus",
+        "value": "0 0 8px #ff333320",
+        "purpose": "Error-state input. The system is rejecting the signal."
+      },
+      {
+        "name": "logo-emission",
+        "value": "0 0 20px #00ff8840",
+        "purpose": "Brand reveal logo text-shadow. The name glows as if it always carried this charge."
+      },
+      {
+        "name": "code-emission",
+        "value": "0 0 12px #00ff8840",
+        "purpose": "Discount code text-shadow. The unique access key is the most luminous element."
+      }
+    ],
+    "motion": [
+      {
+        "name": "fade-in",
+        "value": "fadeIn 400ms ease-out",
+        "purpose": "Default content arrival. Step container, EnigmaText, RevealSequence."
+      },
+      {
+        "name": "fade-in-fast",
+        "value": "fadeIn 200ms ease-out",
+        "purpose": "Error message appearance, copy confirmation."
+      },
+      {
+        "name": "shake-error",
+        "value": "shake 300ms ease-in-out",
+        "purpose": "Wrong answer input shake. translateX oscillation ±8px → ±5px → ±2px."
+      },
+      {
+        "name": "typewriter-cursor",
+        "value": "typewriterCursor 700ms step-start infinite",
+        "purpose": "Block cursor blink in BootSequence and EnigmaText."
+      },
+      {
+        "name": "glitch-entry",
+        "value": "glitchEntry 600ms ease-out forwards",
+        "purpose": "Step transition overlay. translateX + skewX distortion sequence."
+      },
+      {
+        "name": "scanline-scroll",
+        "value": "scanlineScroll 10s linear infinite",
+        "purpose": "Global scanline overlay. Background-position scroll, almost imperceptible."
+      },
+      {
+        "name": "appear-line",
+        "value": "appearLine 200ms ease-out forwards",
+        "purpose": "Boot sequence line reveal. opacity 0→1, translateY 4px→0."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile-baseline",
+        "value": "0px",
+        "purpose": "Stacked layout. Input and button vertical. Main padding 40px 20px."
+      },
+      {
+        "name": "tablet-up",
+        "value": "640px",
+        "purpose": "Input and submit button become inline row. Main padding increases to 60px 20px."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Password Input",
+      "kind": "input",
+      "refersTo": "password-input",
+      "description": "Terminal command line input. Primary interaction surface across all steps.",
+      "html": "<div class=\"ds-password-input\"><span class=\"ds-input-prompt\">&gt;</span><input class=\"ds-input-field\" type=\"password\" placeholder=\"_\" autocomplete=\"off\" spellcheck=\"false\" /></div>",
+      "css": ".ds-password-input { display: flex; align-items: center; border: 1px solid #1a1a1a; background: transparent; transition: border-color 150ms ease, box-shadow 150ms ease; } .ds-password-input:focus-within { border-color: #00ff88; box-shadow: 0 0 8px #00ff8840; } .ds-input-prompt { padding: 12px 10px 12px 16px; color: #00ff88; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 16px; flex-shrink: 0; user-select: none; } .ds-input-field { flex: 1; background: transparent; border: none; outline: none; color: #00ff88; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 16px; padding: 12px 8px; caret-color: #00ff88; } .ds-input-field::placeholder { color: #4a4a4a; }"
+    },
+    {
+      "name": "Password Input (Error)",
+      "kind": "input",
+      "refersTo": "password-input-error",
+      "description": "Error state after wrong answer. Shake animation fires once; border and glow shift to breach palette.",
+      "html": "<div class=\"ds-password-input ds-password-input--error\"><span class=\"ds-input-prompt ds-input-prompt--error\">&gt;</span><input class=\"ds-input-field ds-input-field--error\" type=\"password\" autocomplete=\"off\" /></div>",
+      "css": "@keyframes ds-shake { 0%,100% { transform: translateX(0); } 15% { transform: translateX(-8px); } 30% { transform: translateX(8px); } 45% { transform: translateX(-5px); } 60% { transform: translateX(5px); } 75% { transform: translateX(-2px); } 90% { transform: translateX(2px); } } .ds-password-input--error { border-color: #ff3333; box-shadow: 0 0 8px #ff333320; animation: ds-shake 300ms ease-in-out; } .ds-input-prompt--error { color: #ff3333; } .ds-input-field--error { color: #ff3333; caret-color: #ff3333; }"
+    },
+    {
+      "name": "Submit Button",
+      "kind": "button",
+      "refersTo": "submit-btn",
+      "description": "Invisible at rest. Affordance reveals on hover. Integrated inline with the password input.",
+      "html": "<button class=\"ds-submit-btn\">[ ACCEDI ]</button>",
+      "css": ".ds-submit-btn { background: transparent; border: none; border-left: 1px solid #1a1a1a; color: #4a4a4a; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 13px; letter-spacing: 0.05em; padding: 12px 16px; cursor: pointer; transition: color 150ms ease; white-space: nowrap; min-height: 48px; min-width: 96px; } .ds-submit-btn:hover:not(:disabled) { color: #00ff88; } .ds-submit-btn:disabled { cursor: not-allowed; opacity: 0.3; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "outline-btn",
+      "description": "Secondary action. Copy code, open PDF, waitlist submit. Transparent bg, phosphor border.",
+      "html": "<button class=\"ds-outline-btn\">[ ACCEDI AL DOCUMENTO → ]</button>",
+      "css": ".ds-outline-btn { background: transparent; border: 1px solid #00ff88; color: #00ff88; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 13px; letter-spacing: 0.08em; padding: 10px 20px; cursor: pointer; transition: background 150ms ease; min-height: 48px; display: inline-flex; align-items: center; gap: 8px; } .ds-outline-btn:hover:not(:disabled) { background: #00ff8840; } .ds-outline-btn:disabled { opacity: 0.4; cursor: not-allowed; }"
+    },
+    {
+      "name": "CTA Button",
+      "kind": "button",
+      "refersTo": "cta-btn",
+      "description": "The only filled button. Appears once at brand reveal. Maximum contrast: phosphor fill, black text.",
+      "html": "<a class=\"ds-cta-btn\" href=\"#\">[ ACCEDI ALLA PIATTAFORMA → ]</a>",
+      "css": ".ds-cta-btn { display: flex; align-items: center; justify-content: center; background: #00ff88; color: #000000; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; padding: 14px 24px; text-decoration: none; transition: opacity 150ms ease; min-height: 48px; } .ds-cta-btn:hover { opacity: 0.85; }"
+    },
+    {
+      "name": "Code Box",
+      "kind": "card",
+      "refersTo": "code-box",
+      "description": "Surface container for the discount code. One tonal step above the void substrate.",
+      "html": "<div class=\"ds-code-box\"><p class=\"ds-code-label\">IL TUO ACCESSO</p><div class=\"ds-code-row\"><span class=\"ds-code\">NEXUS-XXXX-XXXX</span><button class=\"ds-copy-btn\">[ COPIA ]</button></div><p class=\"ds-code-note\">Questo codice è stato generato per te. Non esiste una seconda copia.</p></div>",
+      "css": ".ds-code-box { border: 1px solid #1a1a1a; padding: 24px; background: #0f0f0f; } .ds-code-label { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 11px; color: #4a4a4a; letter-spacing: 0.15em; margin-bottom: 16px; text-transform: uppercase; } .ds-code-row { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; } .ds-code { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 20px; font-weight: 700; color: #00ff88; letter-spacing: 0.12em; text-shadow: 0 0 12px #00ff8840; } .ds-copy-btn { background: transparent; border: 1px solid #00ff88; color: #00ff88; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 11px; letter-spacing: 0.10em; padding: 6px 12px; cursor: pointer; transition: background 150ms ease; min-height: 36px; } .ds-copy-btn:hover { background: #00ff8840; } .ds-code-note { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 12px; color: #4a4a4a; font-style: italic; }"
+    },
+    {
+      "name": "Attachment Viewer",
+      "kind": "card",
+      "refersTo": "outline-btn",
+      "description": "Conditional document/media zone between enigma text and password input. Dashed border signals temporary presence.",
+      "html": "<div class=\"ds-attachment\"><p class=\"ds-attachment-header\">▓ DOCUMENTO CIFRATO ALLEGATO</p><button class=\"ds-attachment-btn\">[ ACCEDI AL DOCUMENTO → ]</button></div>",
+      "css": ".ds-attachment { border: 1px dashed #1a1a1a; background: #0f0f0f; padding: 20px; margin-bottom: 32px; } .ds-attachment-header { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 12px; color: #4a4a4a; letter-spacing: 0.12em; margin-bottom: 12px; text-transform: uppercase; } .ds-attachment-btn { background: transparent; border: 1px solid #00ff88; color: #00ff88; font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 13px; letter-spacing: 0.08em; padding: 10px 20px; cursor: pointer; transition: background 150ms ease; min-height: 48px; display: inline-flex; align-items: center; gap: 8px; } .ds-attachment-btn:hover { background: #00ff8840; }"
+    },
+    {
+      "name": "Boot Sequence Line",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Single line of the initialization sequence. Animates in from transparent with a 4px upward slide.",
+      "html": "<div class=\"ds-boot-lines\"><p class=\"ds-boot-line ds-boot-line--visible\">INIZIALIZZAZIONE SISTEMA...</p><p class=\"ds-boot-line ds-boot-line--visible\">CARICAMENTO PROTOCOLLO NEXUS...</p><p class=\"ds-boot-line ds-boot-line--visible\">VERIFICA INTEGRITÀ... OK</p><p class=\"ds-boot-line\">ACCESSO RICHIESTO.<span class=\"ds-block-cursor\"></span></p></div>",
+      "css": "@keyframes ds-appear-line { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } } @keyframes ds-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } } .ds-boot-lines { max-width: 680px; } .ds-boot-line { font-family: 'JetBrains Mono', 'Courier New', monospace; font-size: 14px; color: #00ff88; margin-bottom: 8px; min-height: 1.7em; opacity: 0; } .ds-boot-line--visible { animation: ds-appear-line 200ms ease-out forwards; } .ds-block-cursor { display: inline-block; width: 8px; height: 1em; background: #00ff88; margin-left: 2px; vertical-align: text-bottom; animation: ds-blink 700ms step-start infinite; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Classified Terminal",
+    "overview": "This is not an interface designed to be found. It is a system that predates the web — a classified access protocol running on hardware no one was supposed to touch. The visual logic is that of a government terminal abandoned mid-operation: monochromatic substrates, a single phosphorescent accent, and text that behaves like output from a machine rather than content from a designer. Nothing here invites. Everything permits or refuses.\n\nThe aesthetic is deliberate brutalism, not minimal modernism. Where minimalism removes to delight, this system strips to intimidate. Every removed element is a locked door, not a creative choice. The scanline overlay is not retro nostalgia — it is CRT phosphor that never stopped glowing. The clock in the header is not ambient decoration — it is counting something, and the user doesn't know what. The enigma text does not appear: it decrypts. This distinction matters to every animation decision in the system.\n\nThis system explicitly rejects: web app softness (rounded corners, card shadows, gradient accents), SaaS landing warmth (hero sections, onboarding tooltips, illustration), and anything that would reveal commercial intent before the brand reveal fires.",
+    "keyCharacteristics": [
+      "Mono-font throughout: no display/body split, no typographic hospitality",
+      "Black-on-black tonal elevation: depth through barely-different darkness, never through shadow",
+      "Phosphor as the only light source: one color, one meaning",
+      "Zero border-radius everywhere: edges are absolute, not softened",
+      "Motion as system behavior: glitch is an error signal, not decoration",
+      "State binary: access granted (green) or access denied (red), nothing in between"
+    ],
+    "rules": [
+      {
+        "name": "The Phosphor Monopoly Rule",
+        "body": "One color carries all meaning. Every interactive affordance, every confirmation, every active state runs through #00ff88. A second accent would fracture the system's internal logic. The phosphor is singular because it is singular.",
+        "section": "colors"
+      },
+      {
+        "name": "The Status Binary Rule",
+        "body": "Color encodes exactly two states: access granted (Phosphor Pulse) and access denied (Breach Signal). No warning ambers, no informational blues, no neutral purples. The palette is a permission system.",
+        "section": "colors"
+      },
+      {
+        "name": "The Single Typeface Rule",
+        "body": "JetBrains Mono at every size and weight. No exceptions. A second typeface — even used once — would introduce the idea that this interface was designed, which contradicts the classified-terminal fiction.",
+        "section": "typography"
+      },
+      {
+        "name": "The Uppercase Chrome Rule",
+        "body": "UI chrome (labels, buttons, captions, footer) uses text-transform: uppercase and letter-spacing ≥0.08em. Content (enigma text, body copy) uses natural case. The distinction signals which text is from the machine and which is from the puzzle author.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Surfaces are tonally flat at rest. Glow appears only as a direct response to state: focus, error, or brand reveal. Decorative box-shadows belong to a design language that believes in ambient light. This one does not.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use #00ff88 as the sole accent. Every other token is substrate, neutral, or state signal.",
+      "Do animate as a system response, never for delight. Glitch on step transition, shake on error, fade-in on content load.",
+      "Do use ASCII/Unicode symbols as iconography: ▓ ░ █ ◆ →. No SVG icon libraries, no emoji, no icon fonts.",
+      "Do use dashed borders for conditional surfaces (attachment zones) and solid 1px borders for structural frames.",
+      "Do apply text-transform: uppercase and generous letter-spacing (0.08–0.15em) to all UI chrome.",
+      "Do respect prefers-reduced-motion: eliminate glitch and shake, preserve opacity fade-in only.",
+      "Do enforce font-size: 16px minimum on all mobile inputs to prevent iOS automatic keyboard zoom.",
+      "Do keep the main content column at max-width: 680px, centered.",
+      "Do use font-variant-numeric: tabular-nums on the live clock and any number sequence."
+    ],
+    "donts": [
+      "Don't use border-radius anywhere. Not 2px, not 4px. Zero is the invariant.",
+      "Don't use icon libraries (Lucide, Heroicons, FontAwesome). Any recognizable icon breaks the deniability of this interface.",
+      "Don't introduce a second typeface. No serif for display, no sans for body.",
+      "Don't use gradient text (background-clip: text with a gradient). Text color is single-channel.",
+      "Don't use glassmorphism (backdrop-filter: blur). Overlays are solid darkness.",
+      "Don't use box-shadow for elevation. Use tonal layering (#080808 → #0f0f0f) instead.",
+      "Don't reveal NexusAI branding or product feature language before the brand reveal sequence fires.",
+      "Don't use bounce, spring, or elastic easing. ease-out for arrival, linear for flash states, multi-keyframe for glitch.",
+      "Don't add decorative horizontal rules or standalone separators.",
+      "Don't add a secondary accent color — not even for the reveal. The difference is glow intensity and the first filled button, not new hues."
+    ]
+  }
+}

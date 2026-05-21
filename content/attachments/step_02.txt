@@ -1,0 +1,30 @@
+ARCHIVIO TEMPORALE / NODO 02
+frammenti non consolidati - ricostruzione manuale richiesta
+
+Somma i minuti di ogni contenitore. Il nome del contenitore con il totale più alto è la chiave.
+
+ID        CONTENITORE     FRAMMENTO         MIN     NOTA
+--------------------------------------------------------------------------------
+02.11     gamma           correzione        8       ripresa manuale
+02.03     beta            ricerca           12      cartella non trovata
+02.14     alpha           attesa            7       stato sospeso
+02.08     delta           interruzione      6       contesto perso
+02.01     beta            ricerca           18      doppio passaggio
+02.16     gamma           correzione        11      dato duplicato
+02.05     alpha           attesa            3       blocco breve
+02.19     delta           interruzione      4       riapertura flusso
+02.09     beta            ricerca           9       fonte ambigua
+02.22     gamma           correzione        5       verifica ripetuta
+02.06     alpha           attesa            5       sincronizzazione
+02.18     beta            ricerca           14      ricostruzione
+02.12     delta           interruzione      7       nuova partenza
+02.04     gamma           correzione        6       micro errore
+02.15     alpha           attesa            12      risposta tardiva
+
+AREA DI RICOSTRUZIONE
+alpha: ______ min
+beta:  ______ min
+gamma: ______ min
+delta: ______ min
+
+Il tempo disperso raramente fa rumore. Si riconosce solo quando viene ricomposto.
